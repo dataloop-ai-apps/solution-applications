@@ -47,29 +47,7 @@
 
 ---
 
-### 3. [RAG Blueprint: Knowledge-Base from Banking PDFs](genai/rag/rag_solution_nim_bank_mortgage/README.md)
-
-> **Usecase:** A retail bank needs an internal assistant that helps loan officers instantly find answers about mortgage policies, compliance rules, and product terms buried across hundreds of regulatory documents.
-
-> **Problem:** Loan officers waste hours searching through dense banking PDFs for policy details. Answers are scattered across multiple documents, and incorrect interpretations risk compliance violations.
-
-**Components:**
-| Type | Description |
-|------|-------------|
-| Pipeline | RAG multi-modal preprocess pipeline (PDF parsing, chunking, embedding) |
-| Pipeline | RAG retrieve & generate flow (query → retrieve → LLM answer) |
-| Dataset | Raw PDFs and documents (mortgage policies, banking regulations, product guides) |
-| Dataset | Preprocessed chunks with extracted features and embeddings |
-| Models/Apps | NIM Embedder, LLM, vector store |
-
-**Show:**
-- Ingesting and indexing a corpus of banking/mortgage documents
-- Compliance-aware Q&A — *"What are the income requirements for a jumbo mortgage?"*
-- Source traceability — every answer links back to the exact document and section
-
----
-
-### 4. Metadata Enrichment for Autonomous Vehicles
+### 3. Metadata Enrichment for Autonomous Vehicles
 
 > **Usecase:** An autonomous vehicle company collects millions of dashcam images daily and needs to automatically triage and quality-score them before they enter the annotation pipeline.
 
@@ -89,7 +67,7 @@
 
 ---
 
-### 5. PII Data Extraction with Microsoft Presidio — Healthcare
+### 4. PII Data Extraction with Microsoft Presidio — Healthcare
 
 > **Usecase:** A healthcare organization needs to process patient intake forms and clinical notes, but must detect and redact personally identifiable information (PII) before the data can be used for research or ML training.
 
@@ -109,7 +87,7 @@
 
 ---
 
-### 6. [Video Search & Summarization — NVIDIA NIM Blueprint](genai/vss/vss_solution_nim/README.md)
+### 5. [Video Search & Summarization — NVIDIA NIM Blueprint](genai/vss/vss_solution_nim/README.md)
 
 > **Usecase:** A media company needs to make their massive archive of raw video footage searchable — find specific scenes, spoken phrases, or objects across thousands of hours of unstructured video content.
 
@@ -122,7 +100,7 @@
 | Pipeline | VSS retrieval (graph query → vector search → LLM response) |
 | Dataset | Raw video files (mixed content — interviews, field footage, events) |
 | Dataset | Preprocessed text chunks with embeddings and knowledge graph |
-| Models/Apps | NIM Embedder (Llama 3.2 NeMoRetriever 1B VLM Embed), NIM LLM (Llama 3.1 8B Instruct), VILA VLM, Parakeet ASR |
+| Models/Apps | NIM Embedder (Nemotron 3.5 Embed 1B), NIM LLM (Llama 3.1 8B Instruct), VILA VLM, Parakeet ASR |
 
 **Show:**
 - End-to-end video ingestion — upload a video, get it indexed across visual and audio modalities
@@ -131,7 +109,7 @@
 
 ---
 
-### 7. Data Indexing for Visualization and Understanding — Embedding + Clustering + Semantic Search
+### 6. Data Indexing for Visualization and Understanding — Embedding + Clustering + Semantic Search
 
 > **Usecase:** A data science team has a large image dataset (e.g. retail product photos, satellite imagery, or medical scans) and needs to explore, understand, and curate it visually before building models — without manually browsing thousands of items.
 
